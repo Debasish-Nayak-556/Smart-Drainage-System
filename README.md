@@ -210,7 +210,7 @@ SmartDrainageSystem/
 
 ```bash
 # 1. Clone this repository
-git clone https://github.com/YOUR_USERNAME/SmartDrainageSystem.git
+git clone https://github.com/Debasish-Nayak-556/SmartDrainageSystem.git
 
 # 2. Open the sketch
 #    File → Open → SmartDrainageSystem.ino
@@ -278,13 +278,13 @@ Rain:YES  Dist:20cm  Level:LOW    Pump:OFF
 
 ## 👨‍💻 Author
 
-**BISMAYA GURUPRASAD PANDA**
-- 📧 Email: bismayabismaya04@email.com
-- 🐙 GitHub: [@bismaya-guruprasad-panda-8741](https://github.com/bismaya-guruprasad-panda-8741)
+**DEBASISH NAYAK**
+- 📧 Email: dn193951@email.com
+- 🐙 GitHub: [@Debasish-Nayak-556](https://github.com/Debasish-Nayak-556)
 
 With Co-Author/ My Friend
-Debasish Nayak
-Github - https://github.com/Debasish-Nayak-556
+Bismaya Guruprasad Panda
+Github - https://github.com/Bismaya-Guruprasad-Panda-8741
 ---
 
 ## 📄 License
